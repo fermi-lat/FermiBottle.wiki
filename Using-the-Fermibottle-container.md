@@ -57,6 +57,11 @@ gspec lives in a separate environment from the Fermitools.  This is because gspe
 
 `conda activate py3`
 
+Once the environment is activated you will notice that your console prompt has changed to indicate that the `py3` environment is now active.  It should look something like this:
+
+`(py3) bash-4.1# `
+
+
 When you wish to change environments you mus *deactivate* the `py3` environment first.  You can do this with the command
 
 `conda deactivate`
