@@ -4,6 +4,18 @@ Accumulate problems and solutions here.
 
 * There are no man pages. There never will be, this is an artifact of the base centos container used. They removed manpages and I haven't figured out how to get them back.
 
+### X11 Forwarding (MacOS & Windows)
+
+If GUI windows are not appearing and Tcl/Tk is throwing errors indicating it cannot connect to the display it may be the case that xhost is blocking the connection attempt.  To correct this, try the following steps:
+
+1. In the host machine, run ipconfig
+1. Note the ip address for the Docker network adapter
+1. Still in the host machine, run xhost + <DOCKER IP> where <DOCKER IP> is replaced with the ip address noted above
+1. In the container, make sure that the DISPLAY environment variable is set to <DOCKER IP>:0.0 where <DOCKER IP> is replaced with the ip address noted above
+1. Run the gui program
+
+If this doesn't work, the nuclear option is to run xhost + in a terminal in the host machine. This will disable xserver access controls and will allow any client to connect. This is not recommended unless the above instructions don't work since it make the machine less secure.
+
 ### Mac OS X:
 
 * X11 forwarding does not work properly in XQuartz 2.7.9 This is a known bug that was fixed in subsequent versions, so as a first step users should update their version to 2.7.11+ . If you need to remain on 2.7.9 this patch will fix the issue:
