@@ -11,7 +11,7 @@ the Dockerfile.
 I hope the Dockerfile is self-documenting with its comments, but here's a
 summary.
 
-FermiBottle is built in a Centos 6 container, with the stage name 'builder'.
+FermiBottle is built in a Centos 7 container, with the stage name 'builder'.
 The Yum package manager is used to update the build toolchain. Next, scripts are
 called to install ftools, ScienceTools, tempo(s) etc. This builder
 container has outlived its usefulness, so a newer, younger container is 
