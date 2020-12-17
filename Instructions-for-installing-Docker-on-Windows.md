@@ -64,11 +64,7 @@ Note down the path in whichever format is needed for your version of Docker.  We
 ### Starting the Docker container itself
 Okay.  Now we're ready to go.  You start the docker container by running:
 ```
-docker run --init -it \
--e DISPLAY=$DISPLAY \
--v '<path to data>:/data' \
--p 8888:8888 \
-fssc/fermibottle
+docker run --init -it -e DISPLAY=$DISPLAY -v '<path to data>:/data' -p 8888:8888 fssc/fermibottle
 ```
 where *\<path to data\>* is simply the path you selected in the previous step.  *Note: If the selected directory isn't set up for sharing, Docker will ask if you want to share it.  Select 'Share' and then enter your password at the prompt.  You need to be an administrator in order to do this.*
 
