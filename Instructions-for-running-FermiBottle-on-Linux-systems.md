@@ -23,15 +23,14 @@ It seems the docker rpm repository does not yet have binaries for 18.04. Therefo
 ## Acquire the Docker Image
 
 The FermiBottle image is a 3 Gigabyte file, currently hosted on dockerhub. You can download it directly over
-your internet connection after you have installed docker, or you can install it locally from a tarball provided by the Fermi Science Support Center.
+your internet connection after you have installed docker.
+<!---, or you can install it locally from a tarball provided by the Fermi Science Support Center --->
 
 ### Using DockerHub
 
 `docker pull fssc/fermibottle`
 
-### Or using a local tarball
-
-`unzip fermibottle.tar.zip && docker load < fermibottle.tar`
+<!---### Or using a local tarball `unzip fermibottle.tar.zip && docker load < fermibottle.tar` --->
 
 ## Create a container from the FermiBottle image (Linux)
 
