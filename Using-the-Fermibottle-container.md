@@ -39,21 +39,6 @@ When you wish to change environments you must *deactivate* the `fermi` environme
 
 `conda deactivate`
 
-### Activating gspec
-
-gspec lives in a separate environment from the Fermitools.  This is because gspec is dependent on Python3 whereas the Fermitools still depend on Python2.  To activate the environment which contains gspec use the command 
-
-`conda activate py3`
-
-Once the environment is activated you will notice that your console prompt has changed to indicate that the `py3` environment is now active.  It should look something like this:
-
-`(py3) bash-4.1# `
-
-
-When you wish to change environments you mus *deactivate* the `py3` environment first.  You can do this with the command
-
-`conda deactivate`
-
 ## Jupyter Notebooks
 
 ### Linux & Mac
