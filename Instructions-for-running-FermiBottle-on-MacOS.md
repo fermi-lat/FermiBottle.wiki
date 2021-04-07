@@ -30,7 +30,7 @@ The FermiBottle image is a compressed 3 Gigabyte file, currently hosted on docke
 xhost + 127.0.0.1 && \
 docker create -it --init \
 -e HOST_USER_ID=`id -u $USER` \
--e DISPLAY=docker.for.mac.localhost:0 \
+-e DISPLAY=host.docker.internal:0 \
 -v "`pwd`":/data \
 -p 8888:8888 \
 fssc/fermibottle
