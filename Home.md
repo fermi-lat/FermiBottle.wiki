@@ -3,7 +3,9 @@ Welcome to the FermiBottle Wiki, home for documentation in support of the Fermi 
 
 ## Getting Started
 
-In 2018 the Fermitools will be distributing a Docker container pre-loaded with many of the necessary tools you will require to do Fermi Analysis. This Docker container is called FermiBottle and includes the Fermitools, the Heasarc Ftools, Python 2.7 and associated libraries along with a host of other programs.
+In 2018 the Fermitools will be distributing a Docker container pre-loaded with many of the necessary tools you will require to do Fermi Analysis. This Docker container is called FermiBottle and includes the Fermitools, the Heasarc Ftools, Python 3 and associated libraries along with a host of other programs.
+
+#### [System Recommendations and Requirements](https://github.com/fermi-lat/FermiBottle/wiki/System-Recommendations-and-Requirements)
 
 The rest of this page should provide you with links and instructions for setting up and running the FermiBottle container.
 
