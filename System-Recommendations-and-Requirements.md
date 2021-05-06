@@ -1,4 +1,4 @@
-In order to run the FermiBottle Docker image comfortably and still participate in the Summer School, the Fermi Science Support Center offers the following recommendations.
+In order to run the FermiBottle Docker image comfortably, the Fermi Science Support Center offers the following recommendations.
 
 ## General Recommendations
 
@@ -6,7 +6,6 @@ In order to run the FermiBottle Docker image comfortably and still participate i
 * 64-bit, 4(or more) core processor. 
 * 8GB system RAM.
 * 128GB of available Disk Storage space. Most analyses will not require that much storage, though it is a possibility.
-* BIOS-level hardware virtualization support must be enabled in your BIOS settings.
 
 ## Operating System Specific Recommendations
 
@@ -20,11 +19,12 @@ In order to run the FermiBottle Docker image comfortably and still participate i
 * XQuartz X11 windowing system version 2.8.1 https://www.xquartz.org/
 * Intel Macs are preferred. We have anecdotal reports that Arm64 (M1) Macs can successfully run the FermiBottle, but are not able to offer broad support for that platform at this time.
 * VirtualBox prior to version 4.3.30 must not be installed as it is not compatible with Docker.
+* BIOS-level hardware virtualization support must be enabled in your BIOS settings. This is enabled by default on all newer macs.
 
 ### Windows
 * The only supported version is Windows 10 64-bit: (Home, Pro, Enterprise, or Education) version 1903 (Build 18362 or higher).
 * WSL 2 (The Windows Subsytem for Linux 2) is a hard requirement. You must use the WSL2 Docker backend.
-* Your processor must support Second Level Address Translation (SLAT)
+* BIOS-level hardware virtualization support must be enabled in your BIOS settings.
 
 ## Docker
 
