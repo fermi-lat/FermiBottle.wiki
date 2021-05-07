@@ -20,7 +20,8 @@ You will need an XWindows server running on your Windows 10 machine to allow the
 
 In your Linux distro install the `openssh-server` package.  You can do this with the command `sudo apt-get install openssh-server`.  Confirm the installation and wait for it to finish.  Once that is done, set the proper display settings by running these two commands in the shell:
 
-`export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0` \\
+`export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0` 
+
 `export LIBGL_ALWAYS_INDIRECT=1`
 
 It is **HIGHLY RECOMMENDED** that you add these two commands to the bottom of your `~/.bash_profile` so that they are automatically run each time the distro is launched.
