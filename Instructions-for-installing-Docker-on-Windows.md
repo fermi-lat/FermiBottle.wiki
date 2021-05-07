@@ -15,14 +15,18 @@ After installation has been completed and you've finished all necessary reboots,
 
 You should now have access to docker within your WSL distro of choice.  Test this by opening the distro app and trying the `docker`  command in the shell.  This should print a list of command options for use with docker.  
 
-## Installing an XWindows server
-You will need an XWindows server running on your Windows 10 machine to allow the container/wsl environment to properly open GUI windows.  This has been successfully tested using the [VcXsrv Windows X Server](https://sourceforge.net/projects/vcxsrv/).  Download the software from the SourceForge link and install it.  Once installation is complete launch an XServer using the XLaunch program.  Leave all of the settings untouched **except** for `Disable Access Control` on the "Extra Settings" page.  Make sure this box is checked!  Click through the rest of the launch dialog and hit finish.
+## Installing an XWindows server and setting up forwarding
+You will need an XWindows server running on your Windows 10 machine to allow the container/wsl environment to properly open GUI windows.  This has been successfully tested using the [VcXsrv Windows X Server](https://sourceforge.net/projects/vcxsrv/).  Download the software from the SourceForge link and install it.
 
-In your Linux distro install the `openssh-server` package.  You can do this with the command `sudo apt-get install openssh-server`.  Confirm the installation and wait for it to finish.  Once that is done, set the proper 
-      
+In your Linux distro install the `openssh-server` package.  You can do this with the command `sudo apt-get install openssh-server`.  Confirm the installation and wait for it to finish.  Once that is done, set the proper display settings by running these two commands in the shell:
+
+`export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0`
+`export LIBGL_ALWAYS_INDIRECT=1`
+
+It is **HIGHLY RECOMMENDED** that you add these two commands to the bottom of your `~/.bash_profile` so that they are automatically run each time the distro is launched.
 
 ### Starting the Xserver
-To start the Xserver for the first time, run XLaunch and make the following selections on the various dialog boxes:
+To start the Xserver in Windows 10 for the first time, run XLaunch and make the following selections on the various dialog boxes:
 1. No changes on the first screen, click "Next".
 2. No changes on the second screen, click "Next".
 3. Select "No Access Control" on screen three. Click "Next".
