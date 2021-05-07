@@ -33,58 +33,38 @@ To start the Xserver in Windows 10 for the first time, run XLaunch and make the 
 4. If you want to not have to go through this each time, select "Save Configuration" and name your .xlaunch file. You can then just double click this file to start in the future.
 5. Click "Finish" to start the X11 server.
 
-## Starting the FermiBottle Docker container
-This will depend slightly on the version of Docker you are using.  Follow the instructions below noting any specific variations for the appropriate version you have installed.
+You now have Windows 10 prepared to setup and run the Fermibottle Docker container.
 
-### Start Docker (if it's not already running)
-* **Docker for Windows**: Click on the "Docker for Windows" entry in the start menu.
-* **Docker Toolkit**:  Nothing needed here.  Docker will be started when you launch the terminal in the next step.
+** All of the following instructions are to be done within the Linux distro **
 
-### Open a command shell
-* **Docker for Windows**: You can open either a PowerShell or command prompt window.
-* **Docker Toolkit**:  In this version you need to use the shell window provided by Docker that has been pre-configured to work properly.  Click on the "Docker Quickstart Terminal" entry under the Docker menu in the start menu (or the desktop icon if you had that created).
+## Acquire the Docker Image
 
-### Gather a couple more pieces of information
-We're almost there.  You just need a little bit more information. For the docker container to connect to the Xserver, it needs to know your computer's IP address.  Then we'll set a variable to hold that information.  We also need to decide where we're going to store the data we're working with on the local drive and set up that path.
+The FermiBottle image is a 3 Gigabyte file, currently hosted on dockerhub. You can download it directly over
+your internet connection after you have installed docker.
+<!---, or you can install it locally from a tarball provided by the Fermi Science Support Center --->
 
-#### XServer data
-On the command line (in the Powershell, command prompt, or Docker Terminal):
-1. Run `ipconfig` and find the IP address for your primary network connection.  Note this down somewhere.
-2. Select an existing directory to store your data and note the path (e.g. d:/data/FERMI)
-3. Run `set-variable -name DISPLAY -value <ip address>:0.0`
+### Using DockerHub
 
-#### Getting the data path
-Pick a directory on your computer where you would like to have the data you are working with stored.  The docker container is designed to share this directory with the host operating system.  You can pick any directory you like on your Windows computer but it will located at /data in the container making it easy to access.  If you are using *Docker Toolkit*, you will need to pick (or create) a directory that is under the C:/Users/\<your username\> directory or the container will not be able to properly access it.
+`docker pull fssc/fermibottle`
 
-We need to note down the path to this directory for use when launching the container.  The format will depend on the version of docker you are using.
-* **Docker for Windows**:  This is uses the simple Windows path directly. For example, if you have a directory on your C: drive called "FermiDocker" that you want to store data in, the path would simply be C:/FermiDocker.  
-* **Docker Toolkit**:  This uses a slightly modified version of the path.  If you were using the same FermiDocker directory as above the path would be written out as //c/FermiDocker instead.
+<!---### Or using a local tarball `unzip fermibottle.tar.zip && docker load < fermibottle.tar` --->
 
-We strongly recommend you have a path with no spaces in it for simplicity.  However if you do have spaces in your path, it should would just fine since the path will be enclosed with single quotes when you use it in the command to launch the container.
+## Create a container from the FermiBottle image (Linux)
 
-Note down the path in whichever format is needed for your version of Docker.  We'll be using it in the next step.
-
-
-### Starting the Docker container itself
-Okay.  Now we're ready to go.  You start the docker container by running:
+1. Open a terminal and navigate to your desired working directory. This directory will be shared with the container so you can save work onto your local machine. `cd my/awesome/shared/directory`
+1. Create a new FermiBottle container by copying this block of code into your command line and running it:
 ```
-docker run --init -it -e DISPLAY=$DISPLAY -v '<path to data>:/data' -p 8888:8888 fssc/fermibottle
+docker create -it --init \
+-e HOST_USER_ID=`id -u $USER` \
+-e DISPLAY=$DISPLAY \
+-v /tmp/.X11-unix:/tmp/.X11-unix \
+-v "`pwd`":/data \
+-p 8888:8888 \
+fssc/fermibottle
 ```
-where *\<path to data\>* is simply the path you selected in the previous step.  *Note: If the selected directory isn't set up for sharing, Docker will ask if you want to share it.  Select 'Share' and then enter your password at the prompt.  You need to be an administrator in order to do this.*
 
-You are now ready to start your analysis.
+The big string of numbers and letters that gets printed out is your _Container ID_. That can be hard to remember so you may instead want to use the _NAME_. These should both be listed for you if you run `docker ps -a`.
 
-This should start up the docker container with a command prompt and be ready to go.  If this is your first time running the container, it will need to download it (about 3 GB of data) so it may take a few minutes to get started depending on your network connection.  Be patient and it provides updates as it goes.
+If you were successful, we recommend you *Do Not* make duplicate containers by running docker create again. It can be frustrating if you lose track of which one all of your work was done in if it wasn't saved to the shared directory.
 
-#### Create a Bigger VM
-If you get an error saying "no space left on device", this means that for some reason, the VM created by Docker Toolkit (Windows Home only) is not quite big enough to download and extract the FermiBottle image so we need to make a slightly larger one.  Run the following two commands in the Docker Quickstart Terminal:
-```
-docker-machine rm default
-docker-machine create -d virtualbox --virtualbox-disk-size "20000" default
-```
-This will make a new default VM that has a 20GB disk.  You only have to do this once as Docker will use this VM each time you launch in the future.  You are now ready to actually start the container
-
-
-## Using the Contianer
-
-https://github.com/fermi-lat/FermiBottle/wiki/Using-the-Fermibottle-container
+Continue to [Using the FermiBottle container.](https://github.com/fermi-lat/FermiBottle/wiki/Using-the-Fermibottle-container)
