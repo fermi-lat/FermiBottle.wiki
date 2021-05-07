@@ -1,25 +1,25 @@
-The version of Docker you need depends on the version of Windows you are running.  
+## Install WSL2
+**Requirements:** Admin rights on your machine, Windows 10 (build 18362 or higher)
 
-## Windows 10 Pro or Server
-If you are running Windows 10 Pro or Windows Server (unlikely) then you can use the current [Docker for Windows Community Edition](https://store.docker.com/editions/community/docker-ce-desktop-windows) which is the recommended version if possible.  Follow the link above to download Docker and install it.  Note that this version of Docker requires activation of the Hyper-V hypervisor and doing so disables the ability to run Virtual Box or VMWare. 
+Docker requires Windows Subsystem for Linux 2 (WSL2) to be set up in order to use it as a virtualization backend.  While Docker also allows the use of a Hyper-V backend this is **not recommended or supported** by the FSSC.  
 
-If you see the following error, you don't have a compatible version of Windows.
-```
-Installation failed: one pre-requisite is not fullfilled
+Follow the instructions provided by Microsoft here: [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
-Docker for Windows requires Windows 10 Pro or Enterprise version 14393, or Windows server 2016 RTM to run.
-```
-## All other Windows versions
-If you are running a Home version of Windows 10 or older versions of Windows, then the current Docker for Windows will not run on your system and you will need to run [Docker Toolkit](https://docs.docker.com/toolbox/overview/) instead.  You can find [installation instructions for Docker Toolkit](https://docs.docker.com/toolbox/toolbox_install_windows/) on the Docker Wiki.
+Make sure WSL2 is set as your default version and install either the Ubuntu or Debian distribution app via the Microsoft Store.  After installation is complete open the distro via its associated app and finish setup by providing the username/password combination you'd like to use within the linux environment.  This does not have to be the same as your Windows login.  
 
-This installation process also installs VirtualBox which is needed to run the Fermi Software Docker container.  If you already have Virtual Box installed, you should be able to uncheck that box on the appropriate dialog box.  Otherwise, be sure that it is installed.  Otherwise follow the instructions at the link above and accept the defaults and you should be good to go.
+## Install Docker
 
-**Note for users with multiple drives:** If you wish to have Docker store images and data on a different drive than the default C: drive you must change the location of your virtual machine storage in the Hyper-V Manager before installing Docker.  You can do this by opening the Hyper-V Manager application, right clicking the name of your machine, selecting `Hyper-V Setting`', then changing the path location for `Virtual Hard Disks` and `Virtual Machines`. 
+Once WSL2 is completely set up, download and install Docker Desktop for Windows from the docker download page: [Docker Desktop](https://www.docker.com/products/docker-desktop)
+
+After installation has been completed and you've finished all necessary reboots, open the Docker Desktop program navigate to the settings.  Click the "Resources" tab and open the "WSL Integration" settings.  Make sure the box labeled "Enable integration with my default WSL distro" is checked and that any additional distros you wish to have docker enabled in are toggled on.  Once this is done click the "Apply & Restart" button.  
+
+You should now have access to docker within your WSL distro of choice.  Test this by opening the distro app and trying the `docker`  command in the shell.  This should print a list of command options for use with docker.  
 
 ## Installing an XWindows server
-In addition to installing Docker, you'll need an XWindows server installed as well.  We have tested the Xming XWindows server and found it to work just fine.  
+You will need an XWindows server running on your Windows 10 machine to allow the container/wsl environment to properly open GUI windows.  This has been successfully tested using the [VcXsrv Windows X Server](https://sourceforge.net/projects/vcxsrv/).  Download the software from the SourceForge link and install it.  Once installation is complete launch an XServer using the XLaunch program.  Leave all of the settings untouched **except** for `Disable Access Control` on the "Extra Settings" page.  Make sure this box is checked!  Click through the rest of the launch dialog and hit finish.
 
-To install Xming, download the installer from the [software homepage](https://sourceforge.net/projects/xming/). When you run the installer, be sure to install the XLaunch application and select the "Associate XLaunch with the .xlaunch file extension" option during installation.
+In your Linux distro install the `openssh-server` package.  You can do this with the command `sudo apt-get install openssh-server`.  Confirm the installation and wait for it to finish.  Once that is done, set the proper 
+      
 
 ### Starting the Xserver
 To start the Xserver for the first time, run XLaunch and make the following selections on the various dialog boxes:
