@@ -35,7 +35,7 @@ To start the Xserver in Windows 10 for the first time, run XLaunch and make the 
 
 You now have Windows 10 prepared to setup and run the Fermibottle Docker container.
 
-** All of the following instructions are to be done within the Linux distro **
+**All of the following instructions are to be done within the Linux distro**
 
 ## Acquire the Docker Image
 
