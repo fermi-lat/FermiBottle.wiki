@@ -29,7 +29,7 @@ It is **HIGHLY RECOMMENDED** that you add these two commands to the bottom of yo
 To start the Xserver in Windows 10 for the first time, run XLaunch and make the following selections on the various dialog boxes:
 1. No changes on the first screen, click "Next".
 2. No changes on the second screen, click "Next".
-3. Select "No Access Control" on screen three. Click "Next".
+3. Select "Disable Access Control" on screen three. Click "Next".
 4. If you want to not have to go through this each time, select "Save Configuration" and name your .xlaunch file. You can then just double click this file to start in the future.
 5. Click "Finish" to start the X11 server.
 
