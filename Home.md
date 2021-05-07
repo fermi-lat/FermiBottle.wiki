@@ -15,7 +15,7 @@ To get set up and running you will need to first install Docker, then install th
 
 * [Linux](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-Linux-systems)
 * [Mac OS](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-MacOS)
-* [Windows](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-installing-Docker-on-Windows)
+* [Windows](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-Fermibottle-on-Windows-systems)
 
 ## Usage instructions
 
