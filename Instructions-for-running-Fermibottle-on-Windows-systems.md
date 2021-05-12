@@ -42,11 +42,7 @@ You now have Windows 10 prepared to setup and run the Fermibottle Docker contain
 
 ## Acquire the Docker Image
 
-The FermiBottle image is a 3 Gigabyte file, currently hosted on dockerhub. You can download it directly over
-your internet connection after you have installed docker.
-<!---, or you can install it locally from a tarball provided by the Fermi Science Support Center --->
-
-### Using DockerHub
+The FermiBottle image is an approximately 3 GB file that is hosted on [Docker Hub](https://hub.docker.com/r/fssc/fermibottle). You can download it using a Docker pull command:
 
 `docker pull fssc/fermibottle`
 
