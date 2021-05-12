@@ -5,6 +5,7 @@ Accumulate problems and solutions here.
 ### All Systems
 
 * There are no man pages. There never will be, this is an artifact of the base CentOS container used. They removed manpages and I haven't figured out how to get them back.
+* If the tempo2 plugin throws a library not found error for libpgplot.so and libcfitsio.so.5, try modifying your LD_LIBRARY_PATH in the ~/.bashrc file to add the pgplot directory: `LD_LIBRARY_PATH=/home/astrosoft/pgplot/:$LD_LIBRARY_PATH`
 
 ### macOS & Windows
 
