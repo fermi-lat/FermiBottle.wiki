@@ -1,11 +1,11 @@
-In order to run the FermiBottle Docker image comfortably, the we offer the following recommendations.
+In order to run the FermiBottle Docker image comfortably, we offer the following recommendations.
 
 ## General Recommendations
 
 * **Administrative Privileges** (i.e., a root, superuser, or admin account). Installing and running Docker containers requires administrative permissions for certain setup steps. If you do not have administrative permissions on your system, you will need to contact your system administrator and get them to prepare your environment for you.
-* 64-bit processor with 4 (or more) cores
-* 8GB system RAM
-* 128GB of available Disk Storage space. Most analyses will not require that much storage, though it is a possibility.
+* 64-bit processor with at least four cores
+* 8 GB system RAM minimum
+* 128 GB or more free disk space. Most analyses will not require that much storage, though it is a possibility.
 
 ## Operating System Specific Recommendations
 
@@ -16,8 +16,8 @@ In order to run the FermiBottle Docker image comfortably, the we offer the follo
 
 ### macOS
 * Operating System version 10.15 (Catalina) or 11 (Big Sur)
-* [XQuartz](https://www.xquartz.org/), the X Windows port for macOS version 2.8.1 or above
-* Intel Macs are preferred. We have anecdotal reports that Arm64 (M1) Macs can successfully run the FermiBottle, but are not able to offer broad support for that platform at this time.
+* [XQuartz](https://www.xquartz.org/), the X Windows port for macOS, version 2.8.1 or above
+* Intel Macs are preferred. We have anecdotal reports that Arm64 (M1) Macs can successfully run the FermiBottle but are not able to offer broad support for that platform at this time.
 * VirtualBox prior to version 4.3.30 must not be installed as it is not compatible with Docker.
 * BIOS-level hardware virtualization support must be enabled in your BIOS settings. This is enabled by default on all newer Macs.
 
