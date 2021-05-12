@@ -1,6 +1,6 @@
 ## Installing Docker
 
-FermiBottle requires Docker, which happily runs natively on Linux. If you do not already have Docker installed, you can install it using either your system's package manager, or one of the official docker binaries.
+FermiBottle requires Docker, which happily runs natively on Linux. If you do not already have Docker installed, you can install it using either your system's package manager or one of the official docker binaries.
 
 If you are running a popular distribution of Linux such as Ubuntu, Debian, Fedora, or CentOS please refer to your distributions page here:
 
