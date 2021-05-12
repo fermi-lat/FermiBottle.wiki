@@ -4,9 +4,9 @@ Welcome to the FermiBottle Wiki, home for documentation in support of the Fermi 
 
 ## Getting Started
 
-FermiBottle is a [Docker](https://www.docker.com/) container pre-loaded with the [Fermitools](https://github.com/fermi-lat/Fermitools-conda/wiki), the [HEASARC](https://heasarc.gsfc.nasa.gov/) [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/), Python 3 (and associated libraries) and a host of other programs.
+FermiBottle is a [Docker](https://www.docker.com/) [container](https://en.wikipedia.org/wiki/OS-level_virtualization) pre-loaded with the [Fermitools](https://github.com/fermi-lat/Fermitools-conda/wiki), the [HEASARC](https://heasarc.gsfc.nasa.gov/) [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/), Python 3 (and associated libraries) and a host of other programs.
 
-Please read the [System Recommendations and Requirements](https://github.com/fermi-lat/FermiBottle/wiki/System-Recommendations-and-Requirements) to make sure you have the necessary hardware to run the container and software.
+Please read the [System Recommendations and Requirements](https://github.com/fermi-lat/FermiBottle/wiki/System-Recommendations-and-Requirements) to make sure you have the necessary hardware to run the container and included software.
 
 ## Installation
 
