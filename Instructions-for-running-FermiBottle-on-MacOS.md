@@ -1,23 +1,15 @@
 ## Installing Docker
 
-FermiBottle requires docker, which is available for Mac systems.
-The Docker Community Edition (CE) installer is an open source program provided for the docker community.
+FermiBottle requires Docker, which is available for macOS systems. The Docker Community Edition (CE) installer is an open source program provided for the docker community.
 [Docker provides installation instructions here](https://docs.docker.com/docker-for-mac/install/#install-and-run-docker-for-mac)
 
 ## Acquire the FermiBottle Image
 
-The FermiBottle image is a compressed 3 Gigabyte file, currently hosted on dockerhub. You can download it directly over your internet connection after you have installed docker, or you can install it locally from a tarball provided by the Fermi Science Support Center.
-
-### Using DockerHub
+The FermiBottle image is an approximately 3 GB file that is hosted on [Docker Hub](https://hub.docker.com/r/fssc/fermibottle). You can download it using a Docker pull command:
 
 `docker pull fssc/fermibottle`
 
-### Using local tarball
-
-`unzip fermibottle.tar.zip && docker load < fermibottle.tar`
-
-
-## Create a container from the FermiBottle image (MacOS)
+## Create a container from the FermiBottle image
 
 1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This is accessed from the drop down menu in the upper left corner of your screen, next to the Apple logo.
 1. **Quit XQuartz after setting this option.**
