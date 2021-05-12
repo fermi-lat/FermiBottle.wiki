@@ -13,7 +13,7 @@ Please read the [System Recommendations and Requirements](https://github.com/fer
 To get set up and running, you will need to first install Docker and then install the FermiBottle container. Docker supports Linux, macOS, and Microsoft Windows.  We recommend Unix based systems (macOS or Linux), if possible, as they are likely to have the fewest problems.  We have instructions to walk you through installing Docker and the FermiBottle for each of these operating systems:
 
 * [Linux Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-Linux-systems)
-* [macOS Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-MacOS)
+* [macOS Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-Running-FermiBottle-on-macOS-Systems)
 * [Windows Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-Fermibottle-on-Windows-systems)
 
 ## Usage
