@@ -1,35 +1,31 @@
-# FermiBottle documentation
+# FermiBottle Documentation
+
 Welcome to the FermiBottle Wiki, home for documentation in support of the Fermi containerized analysis environment.
 
 ## Getting Started
 
-In 2018 the Fermitools will be distributing a Docker container pre-loaded with many of the necessary tools you will require to do Fermi Analysis. This Docker container is called FermiBottle and includes the Fermitools, the Heasarc Ftools, Python 3 and associated libraries along with a host of other programs.
+FermiBottle is a [Docker](https://www.docker.com/) container pre-loaded with the [Fermitools](https://github.com/fermi-lat/Fermitools-conda/wiki), the [HEASARC](https://heasarc.gsfc.nasa.gov/) [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/), Python 3 (and associated libraries) and a host of other programs.
 
-#### [System Recommendations and Requirements](https://github.com/fermi-lat/FermiBottle/wiki/System-Recommendations-and-Requirements)
+Please read the [System Recommendations and Requirements](https://github.com/fermi-lat/FermiBottle/wiki/System-Recommendations-and-Requirements) to make sure you have the necessary hardware to run the container and software.
 
-The rest of this page should provide you with links and instructions for setting up and running the FermiBottle container.
+## Installation
 
-## Install instructions
+To get set up and running, you will need to first install Docker and then install the FermiBottle container. Docker supports Linux, macOS, and Microsoft Windows.  We recommend Unix based systems (macOS or Linux), if possible, as they are likely to have the fewest problems.  We have instructions to walk you through installing Docker and the FermiBottle for each of these operating systems:
 
-To get set up and running you will need to first install Docker, then install the FermiBottle container. Documentation has been prepared for each of the 3 main operating systems we will support. Of them we recommend you use one of the Unix based systems (Mac OS, or Linux) as they have the fewest gotchas.
+* [Linux Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-Linux-systems)
+* [macOS Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-MacOS)
+* [Windows Installation Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-Fermibottle-on-Windows-systems)
 
-* [Linux](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-Linux-systems)
-* [Mac OS](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-FermiBottle-on-MacOS)
-* [Windows](https://github.com/fermi-lat/FermiBottle/wiki/Instructions-for-running-Fermibottle-on-Windows-systems)
+## Usage
 
-## Usage instructions
-
-Once you have successfully installed docker and FermiBottle, you'll want to start the container and use it. This page describes how.
-
-[Usage Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Using-the-Fermibottle-container)
+Once you have successfully installed Docker and FermiBottle, follow the [Usage Instructions](https://github.com/fermi-lat/FermiBottle/wiki/Using-the-Fermibottle-container) to start the container and use it. 
 
 ## Troubleshooting
 
-Accumulate problems and solutions here
-[Troubleshooting](https://github.com/fermi-lat/FermiBottle/wiki/Troubleshooting)
+If you run into problems, please check the [Troubleshooting](https://github.com/fermi-lat/FermiBottle/wiki/Troubleshooting) guide. 
 
-## Developer and Instructor Notes.
+## Developer and Instructor Notes
 
-These notes describe how the FermiBottle container was built and how to make changes to it intelligently.
+The [Developer Notes](https://github.com/fermi-lat/FermiBottle/wiki/Developer-Notes) describe how the FermiBottle container was built and how to make changes to it intelligently.
 
-[Developer Notes](https://github.com/fermi-lat/FermiBottle/wiki/Developer-Notes)
+
