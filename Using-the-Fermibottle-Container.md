@@ -21,9 +21,12 @@ While the contents of the shared directory are visible in the container, the pat
 
 ## Using the Fermitools
 
-The Fermitools are now distributed via the Conda package manager.  The tools have already been set up in the Fermibottle container however in order to use them you must activate the appropriate Conda environment.  The default environment you will be dropped into upon starting the container will be named `base` and can be identified by the console prompt having the prefix
+The Fermitools are now distributed via the Conda package manager. The tools have already been set up in the Fermibottle container however in order to use them you must activate the appropriate Conda environment. The default environment you will be dropped into upon starting the container will be named `base` and can be identified by the console prompt. Initially it will look like:
 
-`(base) bash-4.1# `
+`(base) [fermi@58b73fe14391 ~]$ `
+
+where `(base)` is the default conda environment, `fermi` is the username, and `58b73fe14391` is a local container ID. Your container ID will be different. The `$ ` is the traditional marker noting the end of the prompt.
+
 
 ### Activating the tools
 
@@ -33,7 +36,7 @@ In order to activate the environment which contains the Fermitools use the comma
 
 Once the environment is activated you will notice that your console prompt has changed to indicate that the `fermi` environment is now active.  It should look something like this:
 
-`(fermi) bash-4.1# `
+`(fermi) [fermi@58b73fe14391 ~]$ `
 
 When you wish to change environments you must *deactivate* the `fermi` environment first.  You can do this with the command
 
@@ -41,7 +44,10 @@ When you wish to change environments you must *deactivate* the `fermi` environme
 
 ## Jupyter Notebooks
 
-Run a jupyter notebook from within the container with `notebook`.
+Run a jupyter notebook from within the container with 
+
+`notebook`.
+
 That command is an alias provided for you. It is equivalent to
 `jupyter notebook --ip 00.00.00.00 --no-browser`.
 
