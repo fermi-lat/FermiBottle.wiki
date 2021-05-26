@@ -46,11 +46,6 @@ If you just append, docker will simply add a new layer to the set that makes up 
 
 ## Sharing instructions
 
-### Create a local tarball
-
- 1. Save a built image `docker save fermibottle -o fermibottle.tar`
- 1. Compress it with zip, to be nice to windows: `zip fermibottle.tar`
-
 ### Upload to dockerhub 
 
  1. Log in to dockerhub `docker login`
