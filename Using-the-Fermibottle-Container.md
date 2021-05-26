@@ -25,7 +25,7 @@ The Fermitools are now distributed via the Conda package manager. The tools have
 
 `(base) [fermi@58b73fe14391 ~]$ `
 
-where `(base)` is the default conda environment, `fermi` is the username, and `58b73fe14391` is a local container ID. Your container ID will be different. The `$ ` is the traditional marker noting the end of the prompt.
+where `(base)` is the default conda environment, `fermi` is the username, and `58b73fe14391` is a local container ID. Your container ID will be different. The `$ ` is the traditional marker noting the end of the prompt, and the start of the user's place to type commands.
 
 
 ### Activating the tools
