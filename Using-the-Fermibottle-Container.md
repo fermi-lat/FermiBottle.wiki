@@ -7,7 +7,9 @@
 1. If you shut down a container, return to it with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`.
 1. If a container is already running, reattach to a it (get into the command line) with `docker attach CONTAINER_ID_OR_NAME`.
 1. The shared directory is in the container at `/data`.
-1. Launch a second shell with `docker exec -it CONTAINER_ID_OR_NAME su - fermi`. Be sure it's running first!
+
+### Bonus Step! Launch a second shell.
+Many people prefer to use multiple terminal shell instances when performing an analysis. In a separate terminal window on your host machine you can connect to a _running_ fermibottle container with the command `docker exec -it CONTAINER_ID_OR_NAME su - fermi`. Be sure it's running first!
 
 ## The Shared Directory
 
