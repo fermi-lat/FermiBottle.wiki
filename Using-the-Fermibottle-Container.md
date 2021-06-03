@@ -9,7 +9,9 @@
 1. The shared directory is in the container at `/data`.
 
 ### Bonus Step! Launch a second shell.
-Many people prefer to use multiple terminal shell instances when performing an analysis. In a separate terminal window on your host machine you can connect to a _running_ fermibottle container with the command `docker exec -it CONTAINER_ID_OR_NAME su - fermi`. Be sure it's running first!
+Many people prefer to use multiple terminal shell instances when performing an analysis. 
+
+In a separate terminal window on your host machine you can connect to a _running_ fermibottle container with the command `docker exec -it CONTAINER_ID_OR_NAME su - fermi`. Be sure it's running first!
 
 ## The Shared Directory
 
