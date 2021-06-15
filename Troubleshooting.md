@@ -4,6 +4,8 @@ This page contains some known issues and workarounds (if available) organized by
 
 * There are no man pages. They were removed in the base CentOS container used.
 * If the tempo2 plugin throws a library not found error for libpgplot.so and libcfitsio.so.5, try modifying your LD_LIBRARY_PATH in the ~/.bashrc file to add the pgplot directory: `LD_LIBRARY_PATH=/home/astrosoft/pgplot/:$LD_LIBRARY_PATH`
+* If your web browser can't connect to the Jupyter notebook server, you may already have one running.  Check the output when you run the 'notebook' command for messages about port 8888 being already in use. It's probably easiest to shut down all the notebooks and try the notebook command again. By default, the container is only forwarding one port.  If you want to run more notebooks, you have to recreate the container and add more ports.  
+
 
 ## macOS & Windows
 
