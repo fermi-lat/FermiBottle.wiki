@@ -17,6 +17,6 @@ See [Docker for Mac Manual](https://docs.docker.com/docker-for-mac/), particular
 
 ## Windows
 
-On Windows the resources are managed by the host system, so you will need to follow the instructions for modifying those using the [WSL configuration options](https://docs.microsoft.com/en-us/windows/wsl/wsl-config#configure-global-options-with-wslconfig).
+Similarly to Linux, Docker can use all the resources available to WSL2 Virtual Machine (VM), which by default can be limited (e.g., the amount of memory WSL2 can use).  To modify the defaults, you will need to change the [WSL configuration options](https://docs.microsoft.com/en-us/windows/wsl/wsl-config#configure-global-options-with-wslconfig).
 
-See [Docker for Windows Manual](https://docs.docker.com/docker-for-windows/), particularly the instructions under [Resources](https://docs.docker.com/docker-for-windows/#resources), for more details and other options. 
+See [Docker for Windows Manual](https://docs.docker.com/docker-for-windows/), particularly the instructions under [Resources](https://docs.docker.com/docker-for-windows/#resources), for more details and other options.  Note that some instructions only apply if you are running Docker in Hyper-V mode (which we don't recommend).
