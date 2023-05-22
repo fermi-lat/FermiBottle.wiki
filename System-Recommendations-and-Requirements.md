@@ -15,9 +15,9 @@ In order to run the FermiBottle Docker image comfortably, we offer the following
 * [X Windows](https://x.org/wiki/). This is the default graphical rendering system on all major distributions of Linux and the only one supported by the FermiBottle.
 
 ### macOS
-* Operating System version 10.15 (Catalina) or 11 (Big Sur)
+* Operating System version of at least 11 (Big Sur).
 * [XQuartz](https://www.xquartz.org/), the X Windows port for macOS, version 2.8.1 or above
-* Intel Macs are preferred. We have anecdotal reports that Arm64 (M1) Macs can successfully run the FermiBottle but are not able to offer broad support for that platform at this time.
+* FermiBottle can run both Intel and ARM Macs. 
 * VirtualBox prior to version 4.3.30 must not be installed as it is not compatible with Docker.
 * BIOS-level hardware virtualization support must be enabled in your BIOS settings. This is enabled by default on all newer Macs.
 
