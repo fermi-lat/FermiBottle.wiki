@@ -4,7 +4,7 @@ The host system is responsible for giving the docker container computation resou
 
 ## Linux
 
-By default, Docker can use all the resources available on the machine. 
+By default, Docker can use all the resources available on the machine. See the instructions under [Resources](https://docs.docker.com/desktop/settings/linux/#resources) to limit resources available to Docker.
 
 ## MacOS 
 
@@ -13,10 +13,10 @@ By default, Docker can use all the resources available on the machine.
  1. Adjust the available number of CPUs, the amount of available Memory, or the available hard drive space.
  1. Click **Apply and Restart**.
 
-See [Docker for Mac Manual](https://docs.docker.com/docker-for-mac/), particularly the instructions under [Resources](https://docs.docker.com/docker-for-mac/#resources), for more details and other options. 
+See [Docker Settings for Mac](https://docs.docker.com/desktop/settings/mac/), particularly the instructions under [Resources](https://docs.docker.com/desktop/settings/mac/), for more details and other options. 
 
 ## Windows
 
 Similarly to Linux, Docker can use all the resources available to WSL2 Virtual Machine (VM), which by default can be limited (e.g., the amount of memory WSL2 can use).  To modify the defaults, you will need to change the [WSL configuration options](https://docs.microsoft.com/en-us/windows/wsl/wsl-config#configure-global-options-with-wslconfig).
 
-See [Docker for Windows Manual](https://docs.docker.com/docker-for-windows/), particularly the instructions under [Resources](https://docs.docker.com/docker-for-windows/#resources), for more details and other options.  Note that some instructions only apply if you are running Docker in Hyper-V mode (which we don't recommend).
+See [Docker Settings for Windows](https://docs.docker.com/desktop/settings/windows/), particularly the instructions under [Resources](https://docs.docker.com/desktop/settings/windows/#resources), for more details and other options.  Note that some instructions only apply if you are running Docker in Hyper-V mode (which we don't recommend).
