@@ -11,9 +11,9 @@ If you are running a popular distribution of Linux such as Ubuntu, Debian, Fedor
 
 Otherwise, check your system's package manager or help documentation.
 
-### Ubuntu 18.04
+### Advanced Installation Options
 
-It seems the Docker RPM repository does not yet have binaries for 18.04. Therefore you need to use the community repositories and enable permissions yourself.
+If the Docker RPM repository does not yet have binaries for your version of Linux, you need to use the community repositories and enable permissions yourself.
 
 1. Install Docker `sudo apt install docker.io`
 1. Allow your user account to use docker `sudo usermod -a -G docker $USER`
