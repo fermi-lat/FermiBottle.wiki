@@ -29,6 +29,13 @@ This page contains some known issues and workarounds (if available) organized by
     * Kill XQuartz.
     * Run `xhost + 127.0.0.1` in the terminal.
     * Create a new container and launch an X window, like xclock.
+* Launching external GUIs (e.g. ds9) may fail with an error like: "No protocol specified. application-specific initialization failed: couldn't connect to display". 
+    * This may be solved by modifying the ~/.bash_profile on your host OS by adding the following line: "export DISPLAY=localhost:0"
+    * You should then 1) source your modified ~/.bash_profile and 2) create a new container to make sure your changes take effect.
+    * Occasionally & without warning, ds9 etc. windows may suddenly fail to load even after inputing the above fix. If this happens, simply create a new container.
+    * If want to use the separate 'exec' terminal, you may need to set the $DISPLAY variable manually. 
+        *To do this, type 'echo $DISPLAY' in the main window of your active container, which should report back with something like "host.docker.internal:0". 
+        * Next, set the variable in your 'exec' window with the command "export DISPLAY=host.docker.internal:0"
 
 ## Windows
 
