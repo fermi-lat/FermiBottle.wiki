@@ -43,3 +43,4 @@ This page contains some known issues and workarounds (if available) organized by
   * Open a Windows Powershell terminal and run `ipconfig`.  Note the IP address under the heading `Ethernet adapter vEthernet (DockerNAT)`. You can also do this when calling the notebook by using the ip flag in the call (i.e. `notebook --ip <Your.DockerNAT.IP.Address>`)
   * Change the IP address in front of port 8888 in the token string (should be 0.0.0.0) to the IP address determined above.  Reload the page and the Notebook should appear.  
 * If you are using the Docker terminal to interact with the container, you will not be able to pass the ^Z signal (control-z) to suspend the Jupyter Notebook.  To run it in the background, use the command `notebook &`.  To retrieve your cursor, hit enter.  
+* If the container is having problems forwarding X11 windows to the WSL instance set your DISPLAY variable in WSL to `export DISPLAY=:0` and recreate the container
