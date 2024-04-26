@@ -41,8 +41,13 @@ If you just append, docker will simply add a new layer to the set that makes up 
 
  * `git clone https://github.com/fermi-lat/FermiBottle.git`
  * `cd FermiBottle/docker`
- * `docker image build -t fssc/fermibottle .`
+ * `# docker image build -t fssc/fermibottle .`
 
+## Advanced Build Instructions
+
+### on arm (or Apple Silicon)
+
+`time docker buildx build --platform linux/arm64 -t fssc/fermibottle:yy.mm.dd.v.arm64 docker --push`
 
 ## Sharing instructions
 
