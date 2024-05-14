@@ -48,16 +48,23 @@ The FermiBottle image is an approximately 3 GB file that is hosted on [Docker Hu
 
 <!---### Or using a local tarball `unzip fermibottle.tar.zip && docker load < fermibottle.tar` --->
 
+## Prepare your shared directory
+
+The shared directory is a folder on your host machine whose contents are also visible inside the container. Our default instructions are going to ensure that everyone is working from the same shared directory in the same location, but if you are clever you can point this anywhere else on your machine.
+
+```bash
+mkdir $HOME/shared
+```
+
 ## Create a container from the FermiBottle image (Linux)
 
-1. Open a terminal and navigate to your desired working directory. This directory will be shared with the container so you can save work onto your local machine. `cd my/awesome/shared/directory`
 1. Create a new FermiBottle container by copying this block of code into your command line and running it:
-```
+```bash
 docker create -it --init \
 -e HOST_USER_ID=`id -u $USER` \
 -e DISPLAY=$DISPLAY \
 -v /tmp/.X11-unix:/tmp/.X11-unix \
--v "`pwd`":/data \
+-v "$HOME/shared":/shared \
 -p 8888:8888 \
 fssc/fermibottle
 ```
