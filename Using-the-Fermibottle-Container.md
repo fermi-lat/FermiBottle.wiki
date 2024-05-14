@@ -6,7 +6,7 @@
 1. Welcome to FermiBottle! You can exit the container and shut it down by typing `exit` into the container's terminal. Or you can leave the container running in the background with `Ctrl-p + Ctrl-q`.
 1. If you shut down a container, return to it with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`.
 1. If a container is already running, reattach to a it (get into the command line) with `docker attach CONTAINER_ID_OR_NAME`.
-1. The shared directory is in the container at `/data`.
+1. The shared directory is in the container at `/shared`.
 
 ### Bonus Step! Launch a second shell.
 Many people prefer to use multiple terminal shell instances when performing an analysis. 
