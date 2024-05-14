@@ -20,10 +20,7 @@ mkdir $HOME/shared
 ## Create a container from the FermiBottle image
 
 1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This is accessed from the drop down menu in the upper left corner of your screen, next to the Apple logo.
-1. **Quit XQuartz after setting this option.**
-1. Open your activity monitor, make sure XQuartz is shut down.
-1. Open XQuartz again and shut it down again for good measure. This time use `CMD-Q`.
-1. If you're still not sure whether XQuartz shut down all the way, maybe reboot.
+1. You may need to restart XQuartz to ensure this option takes effect.
 1. Create a new FermiBottle container by copying this block of code into your command line and running it:
 
 ```bash
