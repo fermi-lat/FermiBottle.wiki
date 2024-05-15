@@ -17,11 +17,11 @@ In a separate terminal window on your host machine you can connect to a _running
 
 Sharing files between your host machine and the docker container is handled by a shared directory. Any files in the shared directory are shared between both the host machine and the container. Both can read, write and change files found there.
 
-The shared directory is created for you automatically when you run the `docker create ...` command described in the installation instructions. On your host the shared directory is the directory you were in when you ran `docker create`. On the container the shared directory is available in `/data`.
+The shared directory is created for you automatically when you run the `docker create ...` command described in the installation instructions. If you followed our instructions your shared directory is the `$HOME/shared` directory on your host machine. In the container the shared directory is available in `/shared`.
 
-If you do all of your work in the container from within `/data` that work will automatically be saved and available on the host machine.
+If you do all of your work in the container from within `/shared` that work will automatically be saved and available on the host machine.
 
-While the contents of the shared directory are visible in the container, the path of the shared directory is not. For example, if your the host machine has shared the `/Users/EnricoFermi/work` directory with the container, the contents of `/Users/EnricoFermi/work` will appear in `/data` within the container. But the full path `/Users/EnricoFermi/work` will not exist exist within the container.
+While the contents of the shared directory are visible in the container, the path of the shared directory is not. For example, if your host machine has shared the `/Users/EnricoFermi/shared` directory with the container, the contents of `/Users/EnricoFermi/shared` will appear in `/shared` within the container. But the full path `/Users/EnricoFermi/shared` will not exist exist within the container.
 
 ## Using the Fermitools
 
@@ -55,7 +55,7 @@ Run a jupyter notebook from within the container with
 That command is an alias provided for you. It is equivalent to
 `jupyter notebook --ip 00.00.00.00 --no-browser`.
 
-You cannot have more than one jupyter notebook running at a time in FermiBottle by default. Forward more ports during the create step if you want to run more notebooks.
+You cannot have more than one jupyter notebook running at a time in FermiBottle by default. Forward more ports during the create step if you want to run more notebook servers.
 
 ## Using the GBM Data Tools
 
