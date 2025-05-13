@@ -8,7 +8,7 @@ Note the licensing only applies to the Desktop management software. The Docker E
 
 If you wish to use the Docker Desktop, you should make sure that you are able to do so under the [licensing terms](https://docs.docker.com/subscription/desktop-license/).  If not, use the Homebrew/Colima instructions in the next section. 
 
-To install Docker Desktop follow the installation instructions given here:  [https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac](https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac).  
+To install Docker Desktop follow the instructions given here:  [https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac](https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac).  
 
 ## Install Homebrew and Colima
 
