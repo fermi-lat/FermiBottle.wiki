@@ -73,6 +73,10 @@ When you wish to change environments you must *deactivate* the `fermigbm` enviro
 
 The GBM Data Tools provide a series of tutorial in Jupyter notebooks, you can access these by running the command:
 
+Change to the /shared directory. 
+You need to download the notebooks from here: [gdt-demo](https://confluence.slac.stanford.edu/download/attachments/311544594/gdt-demo.zip). 
+Unzip the gdt-demo.zip, it will create a directory called get_demo. 
+Run
 `gbm-notebook`
 
 and pasting the URL into a broswer as described above.  As noted above, you cannot have more than one notebook server running at a time in FermiBottle by default. If you were running a Fermitools Jupyter notebook, you need to quit it. If you still have problems, try quitting and restarting the FermiBottle container.  
