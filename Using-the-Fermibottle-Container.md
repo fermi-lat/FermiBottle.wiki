@@ -73,7 +73,7 @@ When you wish to change environments you must *deactivate* the `fermigbm` enviro
 
 The GBM Data Tools provide a series of tutorial in Jupyter notebooks, you can access these by running the command:
 
-`gbm-demos`
+`gbm-notebook`
 
 and pasting the URL into a broswer as described above.  As noted above, you cannot have more than one notebook server running at a time in FermiBottle by default. If you were running a Fermitools Jupyter notebook, you need to quit it. If you still have problems, try quitting and restarting the FermiBottle container.  
 
