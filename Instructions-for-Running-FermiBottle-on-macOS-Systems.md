@@ -1,37 +1,38 @@
-## Installing Docker Engine
+# Installing Docker Engine
 
+The [Docker Desktop](https://docs.docker.com/desktop/) offers a user-friendly GUI interface, making it probably the easiest way to install the [Docker Engine](https://docs.docker.com/engine/) and manage containers like the FermiBottle on macOS. However, Docker now requires many companies and government entities to purchase a license to use the Desktop software. It remains free for personal and educational purposes. We have included instructions for both installing the engine using Docker Desktop and an alternative method for installing and managing the Docker Engine using [Homebrew](https://brew.sh) and [Colima](https://github.com/abiosoft/colima). You may also want to use Colima if you preferred a command line interface rather than a GUI.
 
-Initially the  [Docker Desktop](https://docs.docker.com/desktop/) was our preferred method for installing the Docker Engine to run the FermiBottle image.
-At that time, the Desktop was free to use by everybody, but ownership changed the licensing terms.
-Which now requires  a [subscription](https://docker.p2hp.com/pricing/index.html) for big companies to continue to use it.
- Even though the Desktop is a commercial product now, the Docker Engine is still free to use.
-The plan is to continue with the Docker Engine (for as long as it stays free.)
-So, this page has been updated to include a free alternative installation instructions for the Docker Engine using [Colima](https://github.com/abiosoft/colima).
+Note the licensing only apple to the Desktop management software. The Docker Engine is still free to use. 
 
-To install the Docker Engine, please use one of these approaches:  
-  1. Installation of the Docker Desktop for the Mac can be found here:   
-[https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac](https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac).  
-  2. Installing the Docker Engine using Homebrew/[Colima](https://github.com/abiosoft/colima/tree/main):  
-    1. Install [Homebrew](https://brew.sh), if not already installed. Instructions can be found here:  
-           [https://smallsharpsoftwaretools.com/tutorials/homebrew/](https://smallsharpsoftwaretools.com/tutorials/homebrew/).  
-    2. Install Colima via Homebrew:  
-           [https://smallsharpsoftwaretools.com/tutorials/use-colima-to-run-docker-containers-on-macos](https://smallsharpsoftwaretools.com/tutorials/use-colima-to-run-docker-containers-on-macos)  
-           * Colima needs to be started/stopped using:  
-               colima start/stop   
-    So, this is a new step needed when restarting/rebooting the Mac.  
-    After Colima is started, standard Docker commands work as previously expected:  
-               docker images
+## Install Docker Desktop 
+
+If you wish to use the Docker Desktop, you should make sure that you are able to do so under the [licensing terms](https://docs.docker.com/subscription/desktop-license/).  If not, use the Homebrew/Colima instructions in the next section. 
+
+To install Docker Desktop follow the installation instructions given here:  [https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac](https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac).  
+
+## Install Homebrew and Colima
+
+If you do not want or cannot use Docker Desktop, you can install the Docker Engine with Homebrew and Colima. 
+
+ 1. Install [Homebrew](https://brew.sh), if not already installed. Instructions can be found here: [https://smallsharpsoftwaretools.com/tutorials/homebrew/](https://smallsharpsoftwaretools.com/tutorials/homebrew/).  
+ 1. Install Colima via Homebrew: [https://smallsharpsoftwaretools.com/tutorials/use-colima-to-run-docker-containers-on-macos](https://smallsharpsoftwaretools.com/tutorials/use-colima-to-run-docker-containers-on-macos)
+ 1. Start Colima with `colima start`.
+
+You will need to do run the start command after restarting or rebooting your Mac.  After Colima is started, standard Docker commands will work, e.g., `docker images`
+
+You can stop Colima with `colima stop `.
 
 ## Acquire the FermiBottle Image
 
-The FermiBottle image compressed is a 3.56 GB file that is hosted on [Docker Hub](https://hub.docker.com/r/fssc/fermibottle). You can download it using a Docker pull command:
+The FermiBottle image is a compressed file (around 3.5 GB) that is hosted on [Docker Hub](https://hub.docker.com/r/fssc/fermibottle). You can download it using a Docker pull command:
 
 `docker pull fssc/fermibottle`
-Local storage, the image expands to 9.17GB.
 
-## Prepare your shared directory
+For local storage, the image expands to 9.17GB.
 
-The shared directory is a folder on your host machine whose contents are also visible inside the container. Our default instructions are going to ensure that everyone is working from the same shared directory in the same location, but if you are clever you can point this anywhere else on your machine.
+## Create your shared directory
+
+The shared directory is a folder on your host machine whose contents are also visible inside the container. Our default instructions are to put it in your home directory, but, if you are want, you can point this to anywhere else on your machine.
 
 ```bash
 mkdir $HOME/shared
