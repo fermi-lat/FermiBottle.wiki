@@ -77,4 +77,4 @@ The GBM Data Tools provide a series of tutorial in Jupyter notebooks, you can ac
 
 and pasting the URL into a broswer as described above.  As noted above, you cannot have more than one notebook server running at a time in FermiBottle by default. If you were running a Fermitools Jupyter notebook, you need to quit it. If you still have problems, try quitting and restarting the FermiBottle container.  
 
-The gbm-demos command will bring up a list of notebook files.  You can start with the index.ipynb notebook. 
+The gbm-notebook command will bring up a list of notebook files. 
