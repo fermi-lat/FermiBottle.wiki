@@ -8,12 +8,16 @@ By default, Docker can use all the resources available on the machine. See the i
 
 ## MacOS 
 
+If you are using **Docker Desktop**:
+
  1. Launch the Docker desktop application by going to **Finder** > **Applications** > **Docker** or click on the whale icon in the menu bar at the top of the screen and select **Preferences**.
  1. Click **Resources** in the side menu.
  1. Adjust the available number of CPUs, the amount of available Memory, or the available hard drive space.
  1. Click **Apply and Restart**.
 
 See [Docker Settings for Mac](https://docs.docker.com/desktop/settings/mac/), particularly the instructions under [Resources](https://docs.docker.com/desktop/settings/mac/), for more details and other options. 
+
+If you are using **Colima**, follow the [Customizing the VM](https://github.com/abiosoft/colima?tab=readme-ov-file#customizing-the-vm) instructions. 
 
 ## Windows
 
