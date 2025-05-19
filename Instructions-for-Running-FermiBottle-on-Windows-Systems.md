@@ -2,15 +2,15 @@
 
 **Requirements:** Admin rights on your machine and Windows 10 (Build 19041 and higher) or Windows 11.
 
-Docker requires Windows Subsystem for Linux (WSL) to be set up in order to use it as a virtualization backend. 
+Docker requires Windows Subsystem for Linux 2 (WSL2) to be set up in order to use it as a virtualization backend. 
 
 Follow the [WSL Installation Guide](https://learn.microsoft.com/en-us/windows/wsl/install) provided by Microsoft.
 
-Make sure WSL is set as your default version and install either the Ubuntu or Debian distribution app via the Microsoft Store.  After installation is complete open the distro via its associated app and finish setup by providing the username/password combination you'd like to use within the linux environment.  This does not have to be the same as your Windows login.  
+Make sure WSL2 is set as your default version and install either the Ubuntu or Debian distribution app via the Microsoft Store.  After installation is complete open the distro via its associated app and finish setup by providing the username/password combination you'd like to use within the linux environment.  This does not have to be the same as your Windows login.  
 
 ## Install Docker
 
-Once WSL is completely set up, download and install [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/).  While Docker allows the use of a Hyper-V backend this is **not recommended or supported** by the FSSC.  
+Once WSL2 is completely set up, download and install [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/).  While Docker allows the use of a Hyper-V backend this is **not recommended or supported** by the FSSC.  
 
 After installation has been completed and you've finished all necessary reboots, open the Docker Desktop program navigate to the settings.  Click the "Resources" tab and open the "WSL Integration" settings.  Make sure the box labeled "Enable integration with my default WSL distro" is checked and that any additional distros you wish to have docker enabled in are toggled on.  Once this is done click the "Apply & Restart" button.  
 
