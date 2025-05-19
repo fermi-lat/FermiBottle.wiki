@@ -16,9 +16,11 @@ If you do not want or cannot use Docker Desktop, you can install the Docker Engi
 
  1. Install [Homebrew](https://brew.sh), if not already installed. Instructions can be found here: [https://smallsharpsoftwaretools.com/tutorials/homebrew/](https://smallsharpsoftwaretools.com/tutorials/homebrew/).  
  1. Install Colima via Homebrew: [https://smallsharpsoftwaretools.com/tutorials/use-colima-to-run-docker-containers-on-macos](https://smallsharpsoftwaretools.com/tutorials/use-colima-to-run-docker-containers-on-macos)
- 1. Start Colima with `colima start`.
+ 1. Start Colima with `colima start`. 
 
 You will need to do run the start command after restarting or rebooting your Mac.  After Colima is started, standard Docker commands will work, e.g., `docker images`
+
+Note Colima defaults to only using 2 GiB of memory, which is probably too low and can cause problems. You can change this with an option to the start command.  See [https://github.com/abiosoft/colima?tab=readme-ov-file#customizing-the-vm](https://github.com/abiosoft/colima?tab=readme-ov-file#customizing-the-vm).
 
 You can stop Colima with `colima stop `.
 
