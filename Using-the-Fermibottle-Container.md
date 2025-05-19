@@ -55,11 +55,13 @@ Run a jupyter notebook from within the container with
 That command is an alias provided for you. It is equivalent to
 `jupyter notebook --ip 00.00.00.00 --no-browser`.
 
+You can then paste in one of the URLs it gives you (e.g., the one starting with `http://00.00.00.00:8888`) into a browser on your host machine. 
+
 You cannot have more than one jupyter notebook running at a time in FermiBottle by default. Forward more ports during the create step if you want to run more notebook servers.
 
-## Using the GBM Data Tools
+## Using the Gamma-ray Data Tools
 
-Like the Fermitools, the [GBM Data Tools](https://fermi.gsfc.nasa.gov/ssc/data/analysis/gbm/) are available in a conda environment that you activate using the command:
+Like the Fermitools, the [Gamma-ray Data Tools](https://fermi.gsfc.nasa.gov/ssc/data/analysis/gbm/) are available in a conda environment that you activate using the command:
 
 `conda activate fermigbm`
 
@@ -71,7 +73,7 @@ When you wish to change environments you must *deactivate* the `fermigbm` enviro
 
 `conda deactivate`
 
-The GBM Data Tools provide a series of tutorial in Jupyter notebooks, you can access these by running the command:
+The Gamma-ray Data Tools provide a series of tutorial in Jupyter notebooks, you can access these by running the command:
 
 Change to the /shared directory. 
 You need to download the notebooks from here: [gdt-demo](https://confluence.slac.stanford.edu/download/attachments/311544594/gdt-demo.zip). 
@@ -81,4 +83,4 @@ Run
 
 and pasting the URL into a broswer as described above.  As noted above, you cannot have more than one notebook server running at a time in FermiBottle by default. If you were running a Fermitools Jupyter notebook, you need to quit it. If you still have problems, try quitting and restarting the FermiBottle container.  
 
-The gbm-notebook command will bring up a list of notebook files. 
+The gdt-notebook command will bring up a list of notebook files. 
