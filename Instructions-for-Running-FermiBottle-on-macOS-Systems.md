@@ -10,6 +10,26 @@ If you wish to use the Docker Desktop, you should make sure that you are able to
 
 To install Docker Desktop follow the instructions given here:  [https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac](https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac).  
 
+
+## Install Homebrew and Podman/Desktop (Found it to be faster with Likelihood notebooks)
+
+If you do not want or cannot use Docker Desktop, you can install an alternative that uses the same commands as the Docker Engine.
+1. Install [Homebrew](https://brew.sh/), if not already installed. Instructions can be found here:  
+   https://smallsharpsoftwaretools.com/tutorials/homebrew/
+2. Install Podman using brew:   
+   brew install --cask podman-desktop
+3. Start Podman-Desktop using Mac’s Finder. Double click on name to load it.
+4. Once the GUI has started,  keep the defaults (There are 3),  
+   click on “Start onboarding”
+5. The next few screens/popups will state items are missing, and will ask you to install them. Your password is also required.
+6. Continue until you get to:   Create a Podman machine. 
+7. At the “Create a Podman machine”, my defaults were set to:  
+    * 6 cpus (out of 12). 
+    * 4 GB of memory (which I increased to 12 Gb/ out of 24Gb). 
+    * Kept the default of 100 GB hard drive space.   
+    Click on  “Next”  
+9. To stop/shutdown Podman, close the Podman Desktop. 
+ 
 ## Install Homebrew and Colima
 
 If you do not want or cannot use Docker Desktop, you can install the Docker Engine with Homebrew and Colima. 
