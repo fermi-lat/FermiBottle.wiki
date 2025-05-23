@@ -28,7 +28,9 @@ If you do not want or cannot use Docker Desktop, you can install an alternative 
     * 4 GB of memory (which I increased to 12 Gb/ out of 24Gb). 
     * Kept the default of 100 GB hard drive space.   
     Click on  “Next”  
-9. To stop/shutdown Podman, close the Podman Desktop. 
+9. To stop/shutdown Podman, close the Podman Desktop.  
+10. When you see "docker start/attach/stop", please use "podman" instead:  
+    "podman start/attach/stop"
  
 ## Install Homebrew and Colima
 
