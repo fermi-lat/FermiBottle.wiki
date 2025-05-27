@@ -11,7 +11,7 @@ If you wish to use the Docker Desktop, you should make sure that you are able to
 To install Docker Desktop follow the instructions given here:  [https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac](https://docs.docker.com/desktop/setup/install/mac-install/#install-and-run-docker-for-mac).  
 
 
-## Install Homebrew and Podman/Desktop (Found it to be faster with Likelihood notebooks)
+## Install Homebrew and Podman/Desktop (Runs the Likelihood notebooks faster than Colima)
 
 If you do not want or cannot use Docker Desktop, you can install an alternative that uses the same commands as the Docker Engine.
 1. Install [Homebrew](https://brew.sh/), if not already installed. Instructions can be found here:  
