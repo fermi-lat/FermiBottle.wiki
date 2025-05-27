@@ -1,6 +1,6 @@
 # Installing Docker Engine
 
-The [Docker Desktop](https://docs.docker.com/desktop/) offers a user-friendly GUI interface, making it probably the easiest way to install the [Docker Engine](https://docs.docker.com/engine/) and manage containers like the FermiBottle on macOS. However, Docker now requires many companies and government entities to purchase a license to use the Desktop software. It remains free for personal and educational purposes. We have included instructions for both installing the engine using Docker Desktop and an alternative method for installing and managing the Docker Engine using [Homebrew](https://brew.sh) and [Colima](https://github.com/abiosoft/colima). You may also want to use Colima if you preferred a command line interface rather than a GUI.
+The [Docker Desktop](https://docs.docker.com/desktop/) offers a user-friendly GUI interface, making it probably the easiest way to install the [Docker Engine](https://docs.docker.com/engine/) and manage containers like the FermiBottle on macOS. However, Docker now requires many companies and government entities to purchase a license to use the Desktop software. It remains free for personal and educational purposes. We have included instructions for both installing the engine using Docker Desktop and an alternative method for installing and managing the Docker Engine using [Homebrew](https://brew.sh) and [Podman](https://podman.io)/[Colima](https://github.com/abiosoft/colima).
 
 Note the licensing only applies to the Desktop management software. The Docker Engine is still free to use. 
 
