@@ -9,7 +9,7 @@ This page contains some known issues and workarounds (if available) organized by
 * If your web browser can't connect to the Jupyter notebook server, you may already have one running.  Check the output when you run the 'notebook' command for messages about port 8888 being already in use. It's probably easiest to shut down all the notebooks and try the notebook command again. By default, the container is only forwarding one port.  If you want to run more notebooks, you have to recreate the container and add more ports.
   * You man also have a Jupyter notebook running on your host system using the same port. Simply change the target port to connect both.
 * If you get messages about the kernel dying when running Jupyter notebooks, you may want to try increasing the amount of memory allocated to the container.  See the instructions on [Managing Container Resources](https://github.com/fermi-lat/FermiBottle/wiki/Managing-container-resources).
-* Notebook may complain about token authentication issues, or prompt the user for a password. Not sure what causes this, but it can be overcome by adding ` --NotebookApp.token=''` to the end of the notebook command. So `notebook --NotebookApp.token=''` for example.
+* Notebook may complain about token authentication issues, or prompt the user for a password. Not sure what causes this, but it can be overcome by adding ` --NotebookApp.token=''` to the end of the notebook command. So `notebook --NotebookApp.token=''` for example.  If this still doesn't work, it may be that something on your system is attempting to access the port - run a full system reboot and attempt to relaunch the notebook.
 
 
 ## macOS & Windows
