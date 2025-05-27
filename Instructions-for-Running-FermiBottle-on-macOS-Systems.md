@@ -72,9 +72,9 @@ mkdir $HOME/shared
 1. You may need to restart XQuartz to ensure this option takes effect.
 1. Create a new FermiBottle container by copying this block of code into your command line and running it:
 
-```bash
 
 When using Docker Desktop or Colima:  
+```bash
 xhost + 127.0.0.1 && \
 docker create -it --init \
 -e HOST_USER_ID=`id -u $USER` \
@@ -82,15 +82,16 @@ docker create -it --init \
 -v "$HOME/shared":/shared \
 -p 8888:8888 \
 fssc/fermibottle
+```
 
-If using  Podman , please use this command instead (WITHOUT the HOST_USER_ID line):  
+If using Podman, please use this command instead (WITHOUT the HOST_USER_ID line):  
+```bash
 xhost + 127.0.0.1 && \
 podman create -it --init \
 -e DISPLAY=host.containers.internal:0 \
 -v "$HOME/shared":/shared \
 -p 8888:8888 \
 fssc/fermibottle
-
 ```
 
 The big string of numbers and letters that gets printed out is your _Container ID_. That can be hard to remember so you may instead want to use the _NAME_. These should both be listed for you if you run `docker/podman ps -a`.
